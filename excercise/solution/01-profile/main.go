@@ -24,4 +24,6 @@ func main() {
 	Age := 16
 	Balance := 1250.50
 	Student := true
+
+	
 }
